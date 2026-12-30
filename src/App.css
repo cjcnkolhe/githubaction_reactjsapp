@@ -1,0 +1,94 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+.hero {
+  background: #dbeafe;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #172554;
+}
+
+.hero p {
+  margin: 20px;
+  font-size: 20px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.courses {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.course-card {
+  background: #f1f5f9;
+  padding: 30px;
+  width: 220px;
+  border-radius: 10px;
+}
+
+.course-card h2 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.about,
+.contact {
+  text-align: center;
+  padding: 50px 20px;
+  background: #eff6ff;
+}
+
+.about p,
+.contact p {
+  margin-top: 15px;
+}
+
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
